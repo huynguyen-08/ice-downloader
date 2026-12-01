@@ -1,0 +1,28 @@
+name: faltcalt_android_engine
+description: Android Kotlin/PlatformChannel MediaEngine adapter backed by youtubedl-android, FFmpeg, Foreground Service, and MediaStore.
+version: 0.1.0
+publish_to: none
+
+resolution: workspace
+
+environment:
+  sdk: ^3.6.0
+  flutter: ">=3.27.0"
+
+dependencies:
+  engine_api:
+  flutter:
+    sdk: flutter
+  shared_core:
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.faltcalt.downloader.engine
+        pluginClass: FaltCaltEnginePlugin
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  lints: ^5.0.0

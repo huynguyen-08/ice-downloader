@@ -1,0 +1,27 @@
+name: faltcalt_downloader
+description: FaltCalt Downloader — Material You (Android 17) media downloader prioritizing Android with shared Dart core.
+publish_to: none
+version: 0.1.0+1
+
+resolution: workspace
+
+environment:
+  sdk: ^3.6.0
+  flutter: ">=3.27.0"
+
+dependencies:
+  dynamic_color: ^1.7.0
+  engine_api:
+  faltcalt_android_engine:
+  flutter:
+    sdk: flutter
+  shared_core:
+  storage:
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  lints: ^5.0.0
+
+flutter:
+  uses-material-design: true

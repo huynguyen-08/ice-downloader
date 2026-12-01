@@ -1,0 +1,2 @@
+-keep class com.yausername.** { *; }
+-keep class com.faltcalt.downloader.engine.** { *; }

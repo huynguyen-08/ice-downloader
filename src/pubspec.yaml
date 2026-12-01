@@ -1,0 +1,12 @@
+name: faltcalt_downloader_workspace
+publish_to: none
+
+environment:
+  sdk: ^3.6.0
+
+workspace:
+  - packages/engine_api
+  - packages/shared_core
+  - packages/storage
+  - platform/android
+  - app

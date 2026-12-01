@@ -1,0 +1,41 @@
+# Third-party reference sources (yt-dlp, FFmpeg, Seal, ...): not part of this project
+distribution code/
+
+# Internal planning docs
+plan/
+
+# Flutter / Dart
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+
+# Android / Gradle
+.gradle/
+local.properties
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+**/android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java
+**/android/gradlew
+**/android/gradlew.bat
+**/android/gradle/wrapper/gradle-wrapper.jar
+
+# Signing keys and secrets: never commit
+*.jks
+*.keystore
+key.properties
+.env
+
+# Build outputs
+*.apk
+*.aab
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store

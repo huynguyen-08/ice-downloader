@@ -1,0 +1,17 @@
+name: shared_core
+description: Platform-independent URL routing, filename sanitization, no-auth guardrails, error mapping, and download orchestration.
+version: 0.1.0
+publish_to: none
+
+resolution: workspace
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  engine_api:
+  path: ^1.9.0
+
+dev_dependencies:
+  lints: ^5.0.0
+  test: ^1.25.0
